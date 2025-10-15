@@ -77,6 +77,7 @@ pip install PyQt5
 pip3 install PyQt5
 
 Note:
+
     pip3 install --upgrade pip 
     if it need be
 
@@ -89,5 +90,8 @@ Note:
 To run the code:
 Press the play button while on the 'Main.py'
 
-or python Main.py
-   python3 Main.py
+or 
+
+python Main.py
+
+python3 Main.py
